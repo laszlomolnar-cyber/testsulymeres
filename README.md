@@ -1,0 +1,2 @@
+# testsulymeres
+Reggeli testsúlymérő app
